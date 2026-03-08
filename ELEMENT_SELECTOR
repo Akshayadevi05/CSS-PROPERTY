@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Element Selector</title>
+    <style>
+        .one{
+            text-align: center;
+            color: blue;
+            background-color: bisque;
+            width: 300px;
+            padding: 10px;
+            margin-left: 500px;
+        
+        }
+        #stalls{
+            text-align: center;
+            color: black;
+            background-color: bisque;
+            width: 300px;
+            padding: 10px;
+            margin-left: 500px;
+        }
+        h4{
+            text-align: center;
+            color: black;
+            background-color: bisque;
+            width: 300px;
+            padding: 10px;
+            margin-left: 500px;
+
+        }
+
+
+         /*unvisited link*/
+        a:link {color : red; margin-left: 600px;}
+
+        /*visited link*/
+        a:visited {color : rgb(10, 174, 51);}
+
+        /*mouse over link*/
+        a:hover {color : rgb(218, 8, 241);}
+
+        /*selected link*/
+        a:active {color : rgb(29, 6, 235);}
+
+        /*Pseudo-classes and HTML Classes*/
+        a.highlight:hover{
+            color: chocolate;
+            font-size: 25px;
+        }
+
+         div{
+            width: 200px;
+            height: 100px;
+            background-color: yellowgreen;
+            color: white;
+            padding: 30;
+            text-align: center;
+            margin-left: 550px;
+            margin-top: 20px;
+        }
+
+        div:hover{
+                background-color: pink;
+            }
+
+    </style>
+</head>
+<body>
+    <!-- Class Selector -->
+     <h1 class="one">BIG CARNIVAL</h1>
+
+
+     <!-- ID Selector -->
+      <p id="stalls">Lots of Stalls Together</p>
+
+      <!-- Element Selector -->
+       <h4>Date: 15 March 2026</h4>
+       <h4>Place: Chennai</h4>
+
+       <!-- Another Class -->
+        <p class="one">Come And Use It Guys.</p>
+
+        <!-- Pseudo-classes -->
+
+        <a href="property.html">Click To Register</a>
+
+        <div>
+            Click To know the magic
+        </div>
+        
+
+
+
+    
+</body>
+</html>
