@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strcture</title>
+    <style>
+        p:first-child{
+            color: red;
+            font-style: arial;
+            font-size: 20px;
+        }
+        p:last-child{
+            color: aqua;
+            font-style: italic;
+            font-size: 20px;
+        }
+        p:nth-child(2){
+            color: greenyellow;
+            font-style: oblique;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <!-- First Child -->
+        <p>This is a Parotta</p>
+        <!-- Second Child -->
+        <p>This is a Dosa</p>
+        <!-- Third Child -->
+         <p>This is a poori</p>
+    </div>
+    
+</body>
+</html>
